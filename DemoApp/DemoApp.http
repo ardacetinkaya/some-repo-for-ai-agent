@@ -4,22 +4,23 @@ GET {{DemoApp_HostAddress}}/account/balance
 Accept: application/json
 
 ###
-
 POST {{DemoApp_HostAddress}}/account/deposit
 Content-Type: application/json
 
 { "amount": 100 }
 
 ###
-
 POST {{DemoApp_HostAddress}}/account/withdraw
 Content-Type: application/json
 
 { "amount": 40 }
 
 ###
-
 GET {{DemoApp_HostAddress}}/account/transactions
 Accept: application/json
 
 ###
+POST {{DemoApp_HostAddress}}/account/deposits/batch
+Content-Type: application/json
+
+{ "amounts": [10, 20, 30] }
